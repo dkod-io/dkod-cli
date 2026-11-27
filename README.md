@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is retired and no longer maintained.** It belongs to an earlier DKOD product that has been discontinued.
+> DKOD is now the governed build pipeline for AI-built internal apps, founded by Haim Ari and Ran Avidan. See **[dkod.ai](https://dkod.ai)**.
+
 > **Archived (2026-08-18).** dkod-cli is superseded by [dkod-signals](https://github.com/dkod-io/dkod-signals) — a device scanner that inventories AI-built apps and emits a metrics-only report. This repo is read-only; see `CLAUDE.md` for what remains useful here.
 
 # dkod — the git-native flight recorder for AI coding agents
